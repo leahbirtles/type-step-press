@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Type Step</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="app.js"></script>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>Type Step</h1>
+        <p>Build a six-step modular type scale.</p>
+      </header>
+      <section aria-label="Controls">
+        <label
+          >Body size (px)<input
+            id="base"
+            type="number"
+            value="16"
+            min="12"
+            max="24"
+            step="1"
+            required
+        /></label>
+        <div class="buttons"></div>
+      </section>
+      <article aria-label="Results">
+        <div id="preview"></div>
+        <dl></dl>
+      </article>
+    </main>
+  </body>
+</html>
