@@ -1,0 +1,20 @@
+const controls = [...document.querySelectorAll("input")];
+const results = document.querySelector("dl");
+const preview = document.querySelector("#preview");
+function update() {
+  const [base, factor] = controls.map((input) =>
+    input.type === "color" ? input.value : input.valueAsNumber,
+  );
+  const size = (step) => Number((base * factor ** step).toFixed(2));
+  results.replaceChildren();
+  function row(label, value) {
+    const term = document.createElement("dt");
+    const definition = document.createElement("dd");
+    term.textContent = label;
+    definition.textContent = value;
+    results.append(term, definition);
+  }
+  row("Body", size(0) + " px");
+}
+
+update();
