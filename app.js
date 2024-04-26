@@ -15,6 +15,7 @@ function update() {
     results.append(term, definition);
   }
   row("Body", size(0) + " px");
+  row("Caption", size(-1) + " px");
 }
 
 update();
