@@ -16,6 +16,7 @@ function update() {
   }
   row("Body", size(0) + " px");
   row("Caption", size(-1) + " px");
+  row("Lead", size(1) + " px");
 }
 
 update();
