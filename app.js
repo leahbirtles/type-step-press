@@ -18,6 +18,7 @@ function update() {
   row("Caption", size(-1) + " px");
   row("Lead", size(1) + " px");
   row("Subhead", size(2) + " px");
+  row("Title", size(3) + " px");
 }
 
 update();
