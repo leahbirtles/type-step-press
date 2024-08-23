@@ -21,5 +21,6 @@ function update() {
   row("Title", size(3) + " px");
   row("Display", size(4) + " px");
 }
+for (const input of controls) input.addEventListener("input", update);
 
 update();
