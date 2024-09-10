@@ -2,6 +2,12 @@ const controls = [...document.querySelectorAll("input")];
 const results = document.querySelector("dl");
 const preview = document.querySelector("#preview");
 function update() {
+  if (controls.some((input) => !input.validity.valid)) {
+    preview.replaceChildren();
+    results.innerHTML =
+      "<dt>Check inputs</dt><dd>Use the ranges beside the fields.</dd>";
+    return;
+  }
   const [base, factor] = controls.map((input) =>
     input.type === "color" ? input.value : input.valueAsNumber,
   );
