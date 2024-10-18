@@ -26,6 +26,8 @@ function update() {
   row("Subhead", size(2) + " px");
   row("Title", size(3) + " px");
   row("Display", size(4) + " px");
+
+  preview.innerHTML = `<div style="font-size:${size(3)}px">Field notes</div><p style="font-size:${base}px">A walk through the old orchard.</p><small style="font-size:${size(-1)}px">Plate 01 / Spring</small>`;
 }
 for (const input of controls) input.addEventListener("input", update);
 
