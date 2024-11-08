@@ -1,0 +1,8 @@
+#preview {
+  font-family: Georgia;
+  overflow-wrap: anywhere;
+  border-block: 3px double currentColor;
+}
+#preview div {
+  letter-spacing: -0.04em;
+}
