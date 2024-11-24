@@ -30,5 +30,13 @@ function update() {
   preview.innerHTML = `<div style="font-size:${size(3)}px">Field notes</div><p style="font-size:${base}px">A walk through the old orchard.</p><small style="font-size:${size(-1)}px">Plate 01 / Spring</small>`;
 }
 for (const input of controls) input.addEventListener("input", update);
+function apply(values) {
+  controls.forEach((input, index) => (input.value = values[index]));
+  update();
+}
+document.querySelector(".buttons").addEventListener("click", (event) => {
+  const values = event.target.dataset.values;
+  if (values) apply(values.split(","));
+});
 
 update();
