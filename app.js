@@ -38,5 +38,7 @@ document.querySelector(".buttons").addEventListener("click", (event) => {
   const values = event.target.dataset.values;
   if (values) apply(values.split(","));
 });
+document.querySelector("#reset").onclick = () =>
+  apply(controls.map((input) => input.defaultValue));
 
 update();
