@@ -13,3 +13,9 @@ body {
   font: 1rem/1.5 system-ui;
   margin: 0;
 }
+main {
+  width: min(92%, 960px);
+  margin: 5vh auto;
+  display: grid;
+  gap: 1.25rem;
+}
