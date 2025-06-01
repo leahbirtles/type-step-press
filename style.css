@@ -30,3 +30,11 @@ h2 {
   font-size: 1rem;
   margin: 0 0 0.4rem;
 }
+section,
+article {
+  background: white;
+  padding: clamp(1rem, 3vw, 2rem);
+  border-radius: 1rem;
+  min-width: 0;
+  box-shadow: 0 6px 22px #0000000a;
+}
