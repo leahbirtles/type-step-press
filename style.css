@@ -38,3 +38,12 @@ article {
   min-width: 0;
   box-shadow: 0 6px 22px #0000000a;
 }
+label {
+  display: grid;
+  gap: 0.3rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+small {
+  font-weight: 400;
+}
