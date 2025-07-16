@@ -47,3 +47,15 @@ label {
 small {
   font-weight: 400;
 }
+input {
+  box-sizing: border-box;
+  width: 100%;
+  min-width: 0;
+  height: 48px;
+  border: 1px solid #777;
+  border-radius: 0.5rem;
+  padding: 0.45rem;
+  font: inherit;
+  background: white;
+  color: inherit;
+}
