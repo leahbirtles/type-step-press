@@ -74,3 +74,8 @@ button {
   font: inherit;
   cursor: pointer;
 }
+#reset {
+  background: white;
+  color: var(--accent);
+  border: 1px solid;
+}
