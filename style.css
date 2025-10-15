@@ -79,3 +79,9 @@ button {
   color: var(--accent);
   border: 1px solid;
 }
+button:hover {
+  box-shadow: 0 0 0 2px var(--accent);
+}
+button:active {
+  transform: translateY(2px);
+}
