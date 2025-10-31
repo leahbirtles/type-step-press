@@ -85,3 +85,7 @@ button:hover {
 button:active {
   transform: translateY(2px);
 }
+:focus-visible {
+  outline: 3px solid #171717;
+  outline-offset: 4px;
+}
