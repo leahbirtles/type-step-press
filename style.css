@@ -100,3 +100,11 @@ dd {
   font-variant-numeric: tabular-nums;
   overflow-wrap: anywhere;
 }
+dt:first-child,
+dd:first-of-type {
+  color: var(--accent);
+  font-size: 1.25rem;
+  font-weight: 750;
+  border-bottom: 2px solid;
+  padding-bottom: 0.6rem;
+}
