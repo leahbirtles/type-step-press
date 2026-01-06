@@ -108,3 +108,8 @@ dd:first-of-type {
   border-bottom: 2px solid;
   padding-bottom: 0.6rem;
 }
+#preview {
+  padding: 1rem;
+  margin-bottom: 1.5rem;
+  border-radius: 0.5rem;
+}
