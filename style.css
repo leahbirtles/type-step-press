@@ -113,3 +113,13 @@ dd:first-of-type {
   margin-bottom: 1.5rem;
   border-radius: 0.5rem;
 }
+@media (min-width: 740px) {
+  main {
+    grid-template-columns: 2fr 3fr;
+    align-items: start;
+  }
+  header,
+  aside {
+    grid-column: 1/-1;
+  }
+}
