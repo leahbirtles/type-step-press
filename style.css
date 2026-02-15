@@ -123,3 +123,17 @@ dd:first-of-type {
     grid-column: 1/-1;
   }
 }
+@media print {
+  button,
+  small {
+    display: none;
+  }
+  body {
+    background: white;
+  }
+  article,
+  section {
+    box-shadow: none;
+    break-inside: avoid;
+  }
+}
