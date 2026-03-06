@@ -40,5 +40,14 @@ document.querySelector(".buttons").addEventListener("click", (event) => {
 });
 document.querySelector("#reset").onclick = () =>
   apply(controls.map((input) => input.defaultValue));
+document.querySelector("#copy").onclick = async () => {
+  const status = document.querySelector('[role="status"]');
+  try {
+    await navigator.clipboard.writeText(results.innerText);
+    status.textContent = " Copied";
+  } catch {
+    status.textContent = " Select the results and copy manually.";
+  }
+};
 
 update();
