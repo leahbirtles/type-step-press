@@ -2,6 +2,7 @@ const controls = [...document.querySelectorAll("input")];
 const results = document.querySelector("dl");
 const preview = document.querySelector("#preview");
 function update() {
+  document.querySelector('[role="status"]').textContent = "";
   if (controls.some((input) => !input.validity.valid)) {
     preview.replaceChildren();
     results.innerHTML =
