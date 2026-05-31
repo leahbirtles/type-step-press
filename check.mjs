@@ -9,6 +9,7 @@ try {
   const rows = page.locator("dl");
   const inputs = page.locator("input");
   assert.ok((await rows.innerText()).includes("39.06 px"));
+  assert.equal(await rows.locator("dd").count(), 6);
 } finally {
   await browser.close();
 }
