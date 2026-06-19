@@ -10,6 +10,8 @@ try {
   const inputs = page.locator("input");
   assert.ok((await rows.innerText()).includes("39.06 px"));
   assert.equal(await rows.locator("dd").count(), 6);
+  for (const field of await inputs.all())
+    assert.ok(await field.evaluate((node) => node.labels.length));
 } finally {
   await browser.close();
 }
