@@ -15,6 +15,11 @@ try {
   for (const [index, value] of [20, 1.5].entries())
     await inputs.nth(index).fill(String(value));
   assert.ok((await rows.innerText()).includes("101.25 px"));
+  await page.getByRole("button", { name: "Compact", exact: true }).click();
+  assert.deepEqual(
+    await inputs.evaluateAll((nodes) => nodes.map((node) => node.value)),
+    ["14", "1.12"],
+  );
 } finally {
   await browser.close();
 }
