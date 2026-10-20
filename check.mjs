@@ -35,6 +35,8 @@ try {
     await inputs.evaluateAll((nodes) => nodes.map((node) => node.value)),
     ["16", "1.33"],
   );
+  await page.locator("#reset").click();
+  assert.ok((await rows.innerText()).includes("39.06 px"));
 } finally {
   await browser.close();
 }
