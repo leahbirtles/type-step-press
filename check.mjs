@@ -37,6 +37,10 @@ try {
   );
   await page.locator("#reset").click();
   assert.ok((await rows.innerText()).includes("39.06 px"));
+  await page.setViewportSize({ width: 320, height: 640 });
+  assert.ok(
+    await page.evaluate(() => document.documentElement.scrollWidth <= 320),
+  );
 } finally {
   await browser.close();
 }
