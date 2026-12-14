@@ -41,6 +41,7 @@ try {
   assert.ok(
     await page.evaluate(() => document.documentElement.scrollWidth <= 320),
   );
+  assert.deepEqual(errors, []);
 } finally {
   await browser.close();
 }
